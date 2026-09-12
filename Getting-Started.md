@@ -9,7 +9,7 @@ Project:
 1. Create a new project
 2. Add ```https://nuget.bepinex.dev/v3/index.json``` to your projects NugetSources
 3. Add ```Bepinex 6.0.0-pre.1``` to your project
-4. Add ```CamOfFlage.Nebula``` to your project
+4. Add ```CamOfFlage.Nebula``` to your project, see a guide on installing Github packages [here](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry#installing-a-package)
 5. Add all needed Worldless libraries from ```Worldless/BepInEx/interop``` to your project
 
 Now your game and project is set up!
